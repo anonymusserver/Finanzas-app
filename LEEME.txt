@@ -1,0 +1,26 @@
+FINANZAS DE RUBÉN · APP ANDROID (APK)
+=====================================
+
+App completa dentro del móvil, como «Mis horas NH»:
+  - no depende de ningún servidor ni de Claude: funciona sin internet;
+  - tus datos se guardan en el propio móvil (la primera vez carga tu copia de seguridad en la pestaña «Año» → «Recuperar copia»);
+  - avisos con sonido: día 1 a las 18:37 y días 12 y 26 a las 19:41
+    (estos dos solo si te queda algo por hacer);
+  - copia de seguridad en la pestaña «Año» (se guarda en Descargas/Finanzas);
+  - se actualiza sola: cuando hay versión nueva en GitHub te avisa al abrirla.
+
+1 · SUBIR A GITHUB (una sola vez)
+   1. github.com → «New» → nombre: Finanzas-app → «Public» → Create.
+   2. «uploading an existing file» → arrastra TODO el contenido de este zip
+      (incluida la carpeta .github) → «Commit changes».
+   3. Pestaña «Actions»: «Compilar APK» tarda 4-6 minutos. En verde →
+      «Releases» → Finanzas.apk.
+
+2 · INSTALAR
+   En el móvil abre github.com/anonymusserver/Finanzas-app/releases,
+   toca Finanzas.apk, permite instalar y abre «Finanzas».
+   La primera vez acepta las notificaciones (para los avisos con sonido).
+
+3 · ACTUALIZACIONES
+   Cada cambio que se suba al repositorio crea un APK nuevo. Al abrir la app
+   sale «Nueva versión de Finanzas · ¿Actualizar?». Tus datos no se tocan.
