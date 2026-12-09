@@ -1,9 +1,11 @@
 FINANZAS DE RUBÉN · APP ANDROID (APK)
 =====================================
 
-App completa dentro del móvil, como «Mis horas NH»:
-  - no depende de ningún servidor ni de Claude: funciona sin internet;
-  - tus datos se guardan en el propio móvil (la primera vez carga tu copia de seguridad en la pestaña «Año» → «Recuperar copia»);
+App de Finanzas para el móvil, sincronizada con la web:
+  - con internet abre tu app de la web (los mismos datos en el móvil y en el ordenador);
+  - sin internet abre la copia guardada en el móvil; lo que apuntes se sube solo
+    a la web en cuanto vuelva la conexión;
+  - la primera vez inicia sesión en Claude con tu cuenta de siempre;
   - avisos con sonido: día 1 a las 18:37 y días 12 y 26 a las 19:41
     (estos dos solo si te queda algo por hacer);
   - copia de seguridad en la pestaña «Año» (se guarda en Descargas/Finanzas);
