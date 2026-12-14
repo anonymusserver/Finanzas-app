@@ -1,0 +1,3 @@
+• Te avisa de cada actualización al abrir la app o al volver a ella, con lo que trae de nuevo.
+• Todo se sincroniza con tu cuenta: lo que apuntas en el móvil sale en la web y al revés.
+• Arriba verás «☁️ Sincronizado» en verde cuando todo está subido.

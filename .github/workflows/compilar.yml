@@ -41,3 +41,4 @@ jobs:
           tag_name: v${{ github.run_number }}
           name: Finanzas 1.${{ github.run_number }}
           files: Finanzas.apk
+          body_path: NOVEDADES.txt
